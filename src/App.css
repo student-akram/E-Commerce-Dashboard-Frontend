@@ -1,0 +1,338 @@
+/* Navigation bar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e1e2f;
+  padding: 15px 40px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 1rem;
+  color: #ddd;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background: #4CAF50;
+  color: white;
+}
+
+.logout {
+  background: #ff4d4f;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+.logout:hover {
+  background: #d9363e;
+}
+.inputBox {
+  width: 100%;
+  max-width: 400px; /* keeps it neat */
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+  box-sizing: border-box;
+}
+
+/* Focus effect */
+.inputBox:focus {
+  border-color: #646cff;   /* highlight color */
+  box-shadow: 0 0 6px rgba(100, 108, 255, 0.5);
+  background-color: #f9f9ff;
+}
+
+/* Optional hover effect */
+.inputBox:hover {
+  border-color: #888;
+}
+
+/* For placeholder text */
+.inputBox::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6beb57, #78f25d);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #66da5b, #5ae85f);
+  box-shadow: 0 4px 12px rgba(119, 215, 90, 0.4);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+/* Brand section inside navbar */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* Navbar main container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;   /* <-- keeps logo + links on same vertical line */
+  background: #1e1e2f;
+  padding: 15px 40px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e1e2f;
+   padding: 15px 20px 15px 10px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Brand block: Logo + Title */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Logo image */
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;  /* optional: makes it smooth */
+}
+
+/* Dashboard text */
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+  margin: 0;  /* removes extra spacing */
+}
+.error-message {
+  position: absolute;
+  top: 100%;       
+  left: 10px;      
+  background: #ffe6e6;
+  color: #d8000c;
+  border: 1px solid #d8000c;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+  margin-top: 6px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+  
+  /* Animation */
+  opacity: 0;
+  transform: translateY(-5px);
+  animation: slideFadeIn 0.3s ease forwards;
+}
+
+.error-message::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 12px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent #d8000c transparent;
+}
+
+@keyframes slideFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.invalid-input {
+  border: 2px solid red !important;
+  animation: shake 0.2s ease-in-out 2;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0px); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-4px); }
+  100% { transform: translateX(0px); }
+}
+.invalid-input {
+  border: 2px solid red !important;
+  box-shadow: 0 0 8px rgba(255, 0, 0, 0.6);
+}
+.product-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.product-table th,
+.product-table td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.product-table thead {
+  background-color: #4CAF50;  /* ✅ Green header */
+  color: white;
+}
+
+.product-table tr:nth-child(even) {
+  background-color: #f2f9f2; /* ✅ Light green row */
+}
+
+.product-table tr:nth-child(odd) {
+  background-color: #ffffff; /* ✅ White row */
+}
+
+.product-table tr:hover {
+  background-color: #d1f7d6; /* ✅ Highlight on hover */
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.product-table td {
+  border-bottom: 1px solid #ddd;
+}
+.product-table thead th {
+  background-color: #4CAF50; /* ✅ Green background */
+  color: #fff;              /* ✅ White text */
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.delete-btn {
+  background-color: #ff4d4d;/* light red */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #ff4d4d; /* slightly brighter on hover */
+  box-shadow: 0px 2px 8px rgba(255, 26, 26, 0.5);
+}
+table {
+  width: 100%;
+  border-collapse: collapse; /* ensures no double borders */
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;  /* light gray border */
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #f4f4f4;
+  color: #333;
+}
+.update-btn {
+  background-color: #77afde;/* light red */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none; 
+  transition: background-color 0.3s ease;
+}
+
+.update-btn:hover {
+  background-color: #77afde; /* slightly brighter on hover */
+  box-shadow: 0px 2px 8px rgba(66, 169, 253, 0.5);
+}
+/* Container */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+/* Search Box */
+.search-box {
+  width: 280px;
+  padding: 10px 15px;
+  border: 2px solid #4CAF50;
+  border-radius: 25px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* On Focus */
+.search-box:focus {
+  width: 350px;
+  border-color: #3e8e41;
+  box-shadow: 0px 4px 10px rgba(76, 175, 80, 0.3);
+}
+
+/* Add a search icon inside */
+.search-box::placeholder {
+  color: #999;
+  font-style: italic;
+}
+.content-container {
+  padding: 20px; /* prevents content from touching navbar */
+}
+
+
+
